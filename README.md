@@ -800,6 +800,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0183-customers-who-never-order](https://github.com/Jeevesh2605/leetcode-solutions/tree/master/0183-customers-who-never-order) |
 | [0184-department-highest-salary](https://github.com/Jeevesh2605/leetcode-solutions/tree/master/0184-department-highest-salary) |
 | [0196-delete-duplicate-emails](https://github.com/Jeevesh2605/leetcode-solutions/tree/master/0196-delete-duplicate-emails) |
+| [0262-trips-and-users](https://github.com/Jeevesh2605/leetcode-solutions/tree/master/0262-trips-and-users) |
 | [0584-find-customer-referee](https://github.com/Jeevesh2605/leetcode-solutions/tree/master/0584-find-customer-referee) |
 | [0620-not-boring-movies](https://github.com/Jeevesh2605/leetcode-solutions/tree/master/0620-not-boring-movies) |
 ## Counting Sort
